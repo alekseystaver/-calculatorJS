@@ -4,13 +4,16 @@ body {
     align-items: center;
     font-family: 'Times New Roman', Times, serif;
     min-height: 500px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: all 0.3s ease;
 }
 
 .calculator {
     width: 300px;
     padding: 30px;
     border-radius: 20px;
-    background-color: antiquewhite;
+    background-color: var(--calc-color);
 }
 
 .inp {
@@ -30,8 +33,9 @@ body {
 .btn {
     height: 60px;
     font-size: medium;
-    background-color: rgb(216, 239, 255);
+    background-color:var(--btn-color);
     cursor: pointer;
+    color: var(--text-color);
 }
 
 .btn:hover {
@@ -40,4 +44,20 @@ body {
 
 .btn:active {
     background-color: #999;
+}
+
+:root {
+    --bg-color: #ffffff;
+    --btn-color:rgb(216, 239, 255);
+    --calc-color: antiquewhite;
+    --text-color: #333333;
+    --primary-color: #007bff;
+}
+
+.theme {
+    --bg-color: #1a1a1a;
+    --text-color: #ffffff;
+    --primary-color: #0d6efd;
+    --btn-color:rgb(50, 69, 82);
+    --calc-color: rgb(127, 109, 84);
 }
